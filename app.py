@@ -76,3 +76,4 @@ with gr.Blocks(title="Autodelegate — Fetch.ai Project Agent") as demo:
 
 if __name__ == "__main__":
     demo.launch()
+# recheck this
